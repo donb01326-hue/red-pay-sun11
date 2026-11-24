@@ -19,9 +19,9 @@ const PaymentInstructions = () => {
   const [showFailure, setShowFailure] = useState(false);
 
   const amount = "6,700";
-  const accountNumber = "5289280742";
+  const accountNumber = "5356320414";
   const bankName = "MONIEPOINT";
-  const accountName = "ADEDAYO JOY OLAGUNDOYE";
+  const accountName = "OJO OLAGUNDOYE";
   const referenceId = `REF${Date.now()}`;
 
   const copyToClipboard = (text: string, field: string) => {
