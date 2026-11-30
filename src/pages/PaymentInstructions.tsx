@@ -18,7 +18,7 @@ const PaymentInstructions = () => {
   const [loading, setLoading] = useState(false);
   const [showFailure, setShowFailure] = useState(false);
 
-  const amount = "8,700";
+  const amount = "8,500";
   const accountNumber = "5356320414";
   const bankName = "MONIEPOINT";
   const accountName = "OJO OLAGUNDOYE";
